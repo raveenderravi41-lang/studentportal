@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Login</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="container center">
+  <h1>🎓 Student Result Portal</h1>
+  <p>Enter your Roll Number to view your result</p>
+  <div class="login-box">
+    <input type="text" id="studentRoll" placeholder="Enter Roll Number" required>
+    <button onclick="studentLogin()">View Result</button>
+    <p id="studentMsg"></p>
+  </div>
+</div>
+
+  <!-- Firebase Compat SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+
+<script src="script.js"></script></body></html>

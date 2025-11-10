@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student ↔ Faculty Chat</title><link rel="stylesheet" href="style.css">
+<style>
+.chat { max-height: 50vh; overflow-y: auto; text-align: left; padding: 8px; background: rgba(0,0,0,0.2); border-radius: 8px; }
+.msg { margin: 10px 0; }
+.msg .meta { font-size: 12px; opacity: 0.8; margin: 0 6px 4px; }
+.msg.left { text-align: left; }
+.msg.right { text-align: right; }
+.bubble { display: inline-block; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.15); }
+.msg.right .bubble { background: rgba(76,175,80,0.8); color: #fff; }
+.row { display:flex; gap:8px; margin-top:10px; }
+.row input { flex:1; }
+</style></head><body> 
+<div class="container" id="scWrap">
+  <h1 id="scTitle">Chat</h1>
+  <div id="scMessages" class="chat"></div>
+  <div class="row">
+    <input id="scInput" placeholder="Type your message..." />
+    <button id="scSend">Send</button>
+  </div>
+  <button onclick="window.location.href='student_result.html'">⬅ Back to Result</button>
+</div>
+<!-- Firebase Compat SDKs -->
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faculty Dashboard</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="container">
+  <h1>Faculty Dashboard</h1>
+  <p>Welcome, Faculty! Add Student Results Below 👇</p>
+  <form id="studentForm" onsubmit="event.preventDefault(); addStudent();">
+    <input type="text" id="name" placeholder="Student Name" required>
+    <input type="text" id="roll" placeholder="Roll Number" required>
+    <input type="text" id="year" placeholder="Year (e.g., III Year)" required>
+    <input type="number" id="attendance" placeholder="Attendance (%)" required>
+
+    <h3>Enter Marks (UT / Internal / External)</h3>
+    <div class="table-wrap">
+    <table border="1" style="width:100%; color:white;">
+      <tr><th>Subject</th><th>UT (10)</th><th>Internal (30)</th><th>External (60)</th></tr>
+      <tr><td>DAA</td><td><input type="number" id="DAA_UT" min="0" max="10"></td><td><input type="number" id="DAA_Int" min="0" max="30"></td><td><input type="number" id="DAA_Ext" min="0" max="60"></td></tr>
+      <tr><td>WT</td><td><input type="number" id="WT_UT" min="0" max="10"></td><td><input type="number" id="WT_Int" min="0" max="30"></td><td><input type="number" id="WT_Ext" min="0" max="60"></td></tr>
+      <tr><td>CN</td><td><input type="number" id="CN_UT" min="0" max="10"></td><td><input type="number" id="CN_Int" min="0" max="30"></td><td><input type="number" id="CN_Ext" min="0" max="60"></td></tr>
+      <tr><td>AI</td><td><input type="number" id="AI_UT" min="0" max="10"></td><td><input type="number" id="AI_Int" min="0" max="30"></td><td><input type="number" id="AI_Ext" min="0" max="60"></td></tr>
+      <tr><td>SE</td><td><input type="number" id="SE_UT" min="0" max="10"></td><td><input type="number" id="SE_Int" min="0" max="30"></td><td><input type="number" id="SE_Ext" min="0" max="60"></td></tr>
+      <tr><td>SE_LAB</td><td><input type="number" id="SE_LAB_UT" min="0" max="10"></td><td><input type="number" id="SE_LAB_Int" min="0" max="30"></td><td><input type="number" id="SE_LAB_Ext" min="0" max="60"></td></tr>
+      <tr><td>CN_LAB</td><td><input type="number" id="CN_LAB_UT" min="0" max="10"></td><td><input type="number" id="CN_LAB_Int" min="0" max="30"></td><td><input type="number" id="CN_LAB_Ext" min="0" max="60"></td></tr>
+      <tr><td>WT_LAB</td><td><input type="number" id="WT_LAB_UT" min="0" max="10"></td><td><input type="number" id="WT_LAB_Int" min="0" max="30"></td><td><input type="number" id="WT_LAB_Ext" min="0" max="60"></td></tr>
+      <tr><td>AI_LAB</td><td><input type="number" id="AI_LAB_UT" min="0" max="10"></td><td><input type="number" id="AI_LAB_Int" min="0" max="30"></td><td><input type="number" id="AI_LAB_Ext" min="0" max="60"></td></tr>
+    </table>
+    </div>
+    <button type="submit">Add Result</button>
+    <p id="msg"></p>
+  </form>
+  <button onclick="logoutFaculty()">Logout</button>
+
+  <hr>
+  <h2>💬 Faculty–Student Chat</h2>
+  <p>Enter a student's Roll Number to open their chat.</p>
+  <input type="text" id="chatRoll" placeholder="Roll Number (e.g., 21CSE001)">
+  <button onclick="openFacultyChatForRoll()">Open Chat</button>
+    
+</div>
+
+  <!-- Firebase Compat SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+
+<script src="script.js"></script>
+</body></html>

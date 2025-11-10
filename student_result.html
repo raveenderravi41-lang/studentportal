@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Result</title><link rel="stylesheet" href="style.css">
+<style>
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse: collapse; width:100%; color:white; }
+  th, td { padding:10px; border:1px solid rgba(255,255,255,0.2); text-align:center; }
+  th { background: rgba(0,0,0,0.3); }
+</style></head><body>
+<div class="container">
+  <h1>Student Result</h1>
+  <button onclick=\"openStudentChat()\">💬 Chat with Faculty</button>
+  <div id="resultDisplay"></div>
+  <button onclick="logoutStudent()">Logout</button>
+</div>
+
+  <!-- Firebase Compat SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+
+<script src="script.js"></script></body></html>
